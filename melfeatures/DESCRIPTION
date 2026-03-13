@@ -1,0 +1,14 @@
+Package: melfeatures
+Type: Package
+Title: Melody Feature Extraction
+Version: 0.1.0
+Authors@R: person("Seb", "Silas", role = c("aut","cre"))
+Description: Summary feature extraction for melodies.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Imports:
+    melobj,
+    dplyr,
+    tibble
+RoxygenNote: 7.3.3

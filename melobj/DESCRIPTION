@@ -1,0 +1,19 @@
+Package: melobj
+Type: Package
+Title: Melody Object and Transforms
+Version: 0.1.0
+Authors@R: person("Seb", "Silas", role = c("aut","cre"))
+Description: Core melody object representation, IO readers, and melodic transforms.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Imports:
+    tibble,
+    dplyr,
+    purrr,
+    stringr,
+    R6,
+    magrittr
+RoxygenNote: 7.3.3
+Depends: 
+    R (>= 3.5)
