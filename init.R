@@ -24,6 +24,18 @@ compute_similarity(m1, m2)
 
 devtools::load_all("melfeatures")
 
+# setwd('melfeatures')
+
+compute_feature(m1, "p_range")
+
+mel_feats <- mel_features(m1)
 
 
-melfeatures::basic_features(m1)
+melodies <- list(
+  mel1 = m1,
+  mel2 = m2
+)
+
+features <- mel_feature_matrix(melodies)
+
+similarity <- mel_feature_similarity(features)
