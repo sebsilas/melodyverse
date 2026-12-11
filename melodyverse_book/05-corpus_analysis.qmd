@@ -1,0 +1,13 @@
+# Corpus Analysis
+
+## 
+
+Corpus analysis opens new statistical possibilities. Notions of frequencies.
+
+Surface vs. deep structure
+
+PCA of features (point to later PLS regression later)
+
+
+**Corpus-to-corpus similarity**
+

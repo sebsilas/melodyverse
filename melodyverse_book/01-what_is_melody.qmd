@@ -1,0 +1,19 @@
+# What is a melody?
+
+What is a melody? How can it be represented by a computer?
+
+A melody is a sequence of discrete—categorical—pitches. Human cognition has settled upon dividing up the continuous frequency spectrum into such discrete pitches, across cultures (CITE).
+
+In the West, we have settled upon a twelve tone "chromatic" pitch system. From these twelve pitches, we tend to use subsets of seven notes, forming seven- \*diatonic\* scales (the major and minor scales).
+
+A simple computational representation is to give each distinct pitch its own integer. We have a convention for doing this called MIDI. In MIDI, a middle C is 60, the Db a semitone above that is 61, D above that 62 etc.
+
+Thus, a first basic computational representation of a melody can assign MIDI notes as integers and each notes duration in seconds or milliseconds. We can also give the *onset* of each note, which is a transformation of their durations or vice versa.
+
+Thus, we form our basic melodic representation, which in R can be best formulated as a dataframe with a column for each of pitch, onset, or duration, and then each row occupying. Note that this "vertical" representation seems to be at odds with the "horizontal" nature of a melody, which we might expect to be like this:
+
+The reason for the vertical representation is to use the standard in datascience that columns represent "features". Features will become important later.
+
+## 
+
+## String Representations

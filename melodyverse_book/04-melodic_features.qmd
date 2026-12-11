@@ -1,0 +1,11 @@
+# Melodic Features
+
+## 
+
+Features as a summary (statistic) over a melody.\
+\
+Compression of information.\
+\
+Aggregation.\
+\
+Typically a mean, but could be e.g., standard deviation.

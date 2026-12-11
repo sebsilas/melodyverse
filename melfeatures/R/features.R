@@ -376,15 +376,17 @@ feature_registry$tonal_contrast <- list(
 )
 
 
-feature_registry$mode_major <- list(
+feature_registry$mode <- list(
   transform = "pitch",
   fun = function(p) {
     
     ks <- ks_profile(p)
     
-    if(nrow(ks) == 0) return(NA_real_)
+    if(nrow(ks) == 0) return(NA_character_)
     
-    if(ks$type[1] == "major") 1 else 0
+    mode <- factor(ks$type[1], levels = c("major", "minor") )
+    
+    return(mode)
   }
 )
 
@@ -439,3 +441,6 @@ feature_registry$mode_major <- list(
 #     100 * log(N)/(1 - V1/V)
 #   }
 # )
+
+
+available_mel_feats <- names(feature_registry)

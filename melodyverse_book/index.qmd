@@ -1,0 +1,15 @@
+# Preface {.unnumbered}
+
+Does the world need another musicological toolbox? Perhaps not. Why then, bother engaging with ours, of all the other great choices established over the years?\
+\
+There are several reasons why we wrote this toolbox:\
+
+-   We are all R coders, and there are not really any toolboxes here. Intimacy with statistical modelling packages. Interface with test deployment software (psychTestR, particularly adaptive testing). We want to be able to easily *inject* stimuli into new behavioural tests, leading to the chain: stimulus representations -\> test platform -\> statistical modelling environment.
+
+<!-- -->
+
+-   We focus on melodies. Can be traced back to Meloverse and FANTASTIC days.
+
+-   We focus on melody/cognitive psychological approach. Music for us is always related to behaviour (unlike many musicological agendas). Put in machine learning terms: our modelling is usually outcome-driven, where the outcome (DV) is something behavioural. Therefore melodyverse is an integrated approach coupling musicological representations with behaviour at its heart.
+
+-   Authors have their own nuances.

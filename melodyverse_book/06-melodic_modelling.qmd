@@ -1,0 +1,68 @@
+# Melodic Modelling
+
+Now that we have a bunch of useful representations of melodies, including features and item bank levels.
+
+-   **Melodic features -\> causal claim/hypothesis (logical)**
+
+## Aggregation
+
+-   Note the difference aggregation approach’s stimulus vs. participant level.
+
+<!-- Aggregation functions -->
+
+-   Relates to **EFA vs. PCA**
+
+## EFA vs. PCA
+
+-   This also relates to EFA vs. PCA
+
+## Mixed Effects Models
+
+Mixed effects modelling naturally leads to modeling both together (language as fixed effects problem)
+
+## Pre-Implemented Modelling Routines
+
+### Feature Selection
+
+-   s(PLS) as a selector
+-   Genetic Algorithm
+-   Random Forest Variable Importances
+-   Lasso
+-   Ridge
+-   xgboost combining and non-linear
+-   Horseshoe prior
+
+### Dimension Reduction
+
+-   PCA
+-   SPLS - dimension reduction with guided outcome —PLS regression, now we have. DV! Supervised. Contrast to corpus analysis.
+
+### Hybrid Pipelines
+
+e.g., the sPLS, genetic, random forest VI melsim paper pipeline
+
+### Compare Item Banks
+
+## Melodic Memory
+
+## 
+
+Recognition vs. Recall\
+\
+Sonic logo memories paper -\> highlights how the DV can really change the nature of mel feature components
+
+## Pre-Implemented Models
+
+-   Melodic Feature Component PCs (Silas et al., 2026) / various
+
+-   Recall Sonic Logos (Silas et al., 2026)
+
+-   Recognition Sonic Logos (Silas et al., 2026)
+
+-   Singing Difficulty (Silas, Müllensiefen, & Kopiez, 2023)
+
+-   Melodic Recall (Silas & Müllensiefen, 2023)
+
+-   Emotional Expression Sonic Logos (SoundOut collab)
+
+-   Playing By Ear Difficulty (Silas, 2026)
